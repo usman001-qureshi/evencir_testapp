@@ -6,11 +6,11 @@ A Flutter test project built as part of the Evencir interview assessment. The ap
 
 ## 📦 Download & Demo
 
-[![Download APK](https://img.shields.io/badge/Download-APK-green?style=for-the-badge)](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases/download/v1.0/app-release.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-green?style=for-the-badge)](https://drive.google.com/file/d/18VhAeGs_z454PZ4MPTRvK29oJhx4R-YL/view?usp=sharing)
 
-[▶️ Watch App Demo Video](https://drive.google.com/file/d/YOUR_VIDEO_ID/view)
+[▶️ Watch App Demo Video](https://drive.google.com/file/d/1VuKngNUtzqXgFz-Hz41R-EPnIza8Gj5G/view?usp=sharing)
 
-[📸 View Screenshots](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/tree/main/screenshots)
+[📸 View Screenshots](https://github.com/usman001-qureshi/evencir_testapp/tree/main/screenshots)
 
 ---
 
@@ -87,11 +87,11 @@ lib/
 
 > Screenshots are stored in the `/screenshots` folder of this repository.
 
-[📸 View All Screenshots](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/tree/main/screenshots)
+[📸 View All Screenshots](https://github.com/usman001-qureshi/evencir_testapp/tree/main/screenshots)
 
-| Nutrition | Plan | Mood | Profile |
-|---|---|---|---|
-| ![Nutrition](screenshots/nutrition.png) | ![Plan](screenshots/plan.png) | ![Mood](screenshots/mood.png) | ![Profile](screenshots/profile.png) |
+| Nutrition | Bottom Sheet | Plan | Mood | Profile |
+|---|---|---|---|---|
+| ![Nutrition](screenshots/nutrition.png) | ![BottomSheet](screenshots/bottom_sheet.png) | ![Plan](screenshots/plan.png) | ![Mood](screenshots/mood.png) | ![Profile](screenshots/profile.png) |
 
 ---
 
@@ -99,7 +99,7 @@ lib/
 
 A full walkthrough of the app including all four screens, animations, the mood wheel interaction, and drag-and-drop workout rescheduling.
 
-[▶️ Watch App Demo Video](https://drive.google.com/file/d/YOUR_VIDEO_ID/view)
+[▶️ Watch App Demo Video](https://drive.google.com/file/d/1VuKngNUtzqXgFz-Hz41R-EPnIza8Gj5G/view?usp=sharing)
 
 ---
 
@@ -107,7 +107,7 @@ A full walkthrough of the app including all four screens, animations, the mood w
 
 Install directly on any Android device (no Play Store needed).
 
-[⬇️ Download app-release.apk](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases/download/v1.0/app-release.apk)
+[⬇️ Download app-release.apk](https://drive.google.com/file/d/18VhAeGs_z454PZ4MPTRvK29oJhx4R-YL/view?usp=sharing)
 
 ---
 
@@ -115,7 +115,7 @@ Install directly on any Android device (no Play Store needed).
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/usman001-qureshi/evencir_testapp.git
 cd evencir_testapp
 
 # Install dependencies
